@@ -1,2 +1,48 @@
-# technical-ai-safety
-Technical notes, paper breakdowns, and code experiments exploring AI alignment, mechanistic interpretability, and model evaluations.
+# Technical AI Safety
+
+Technical notes, paper breakdowns, and code experiments exploring AI alignment, mechanistic interpretability, and model evaluations, with a focus on how they apply to code-generating models.
+
+## Notes
+
+See the [notes index](notes/README.md) for all note sets.
+
+## Experiments
+
+See the [experiments index](experiments/README.md) for planned and completed experiments.
+
+## Repository Structure (Planned)
+
+```text
+technical-ai-safety/
+├── README.md
+├── LICENSE
+├── docs/
+│   ├── template-notes.md                 # template for a unit's notes.md
+│   └── template-experiment.md            # template for an experiment README
+├── notes/
+│   ├── README.md                         # index of all note sets
+│   └── bluedot-technical-ai-safety/
+│       ├── README.md                     # course overview, dates, links to related experiments
+│       ├── 01-technical-challenge/
+│       │   └── notes.md
+│       ├── 02-training-safer-models/
+│       │   └── notes.md
+│       ├── 03-detecting-danger/
+│       │   ├── notes.md
+│       │   └── details-1.md              # consider lab frameworks for Anthropic / OpenAI / GDM / Meta
+│       ├── 04-understanding-ai/
+│       │   └── notes.md
+│       ├── 05-minimising-harm/
+│       │   └── notes.md
+│       └── 06-start-contributing/
+│           ├── notes.md
+│           └── one-pager.md
+├── experiments/
+│   ├── README.md                         # index: status, source, links to external repos
+│   └── experiment-1-named/
+│       ├── README.md                     # what I ran, what broke, what I changed
+│       ├── code.py
+│       └── results/
+├── pyproject.toml
+└── uv.lock
+```
