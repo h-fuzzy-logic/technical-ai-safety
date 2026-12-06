@@ -24,12 +24,15 @@ technical-ai-safety/
 │   └── bluedot-technical-ai-safety/
 │       ├── README.md                     # course overview, dates, links to related experiments
 │       ├── 01-technical-challenge/
-│       │   └── notes.md
+│       │   ├── notes.md
+│       │   ├── reward-misspecification.md # outer alignment failure, applied to code
+│       │   ├── goal-misgeneralization.md  # inner alignment failure, applied to code
+│       │   └── saints-sycophants-schemers.md # what a trained model might want, applied to code
 │       ├── 02-training-safer-models/
 │       │   └── notes.md
 │       ├── 03-detecting-danger/
 │       │   ├── notes.md
-│       │   └── details-1.md              # consider lab frameworks for Anthropic / OpenAI / GDM / Meta
+│       │   └── details-1.md               # consider lab frameworks for Anthropic / OpenAI / GDM / Meta
 │       ├── 04-understanding-ai/
 │       │   └── notes.md
 │       ├── 05-minimising-harm/
