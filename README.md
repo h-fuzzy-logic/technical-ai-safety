@@ -29,7 +29,10 @@ technical-ai-safety/
 │       │   ├── goal-misgeneralization.md  # inner alignment failure, applied to code
 │       │   └── saints-sycophants-schemers.md # what a trained model might want, applied to code
 │       ├── 02-training-safer-models/
-│       │   └── notes.md
+│       │   ├── notes.md
+│       │   ├── rlhf-python-pep-assistant.md # RLHF's three stages, applied to a Python coding assistant
+│       │   ├── rlhf-diagram.png           # RLHF pipeline: base model to released assistant
+│       │   └── aws-ML-14874_image001.jpg  # AWS RLHF overview diagram
 │       ├── 03-detecting-danger/
 │       │   ├── notes.md
 │       │   └── details-1.md               # consider lab frameworks for Anthropic / OpenAI / GDM / Meta
