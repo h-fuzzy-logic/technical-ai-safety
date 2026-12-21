@@ -35,7 +35,9 @@ technical-ai-safety/
 │       │   └── aws-ML-14874_image001.jpg  # AWS RLHF overview diagram
 │       ├── 03-detecting-danger/
 │       │   ├── notes.md
-│       │   └── details-1.md               # consider lab frameworks for Anthropic / OpenAI / GDM / Meta
+│       │   ├── notes-anthropic-vs-google.md # Anthropic RSP vs Google Frontier Safety Framework, summarized with gpt-oss-20b
+│       │   ├── how-a-model-learns-blackmail.md # how each training stage could contribute to blackmail
+│       │   └── running-models-locally-with-jan.md # memory, context sizing and safe Hugging Face picks for local models
 │       ├── 04-understanding-ai/
 │       │   └── notes.md
 │       ├── 05-minimising-harm/

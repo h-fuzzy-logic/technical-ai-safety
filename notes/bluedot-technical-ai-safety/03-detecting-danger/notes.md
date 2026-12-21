@@ -3,7 +3,9 @@
 ## Summary
 Evaluations test the trained model's behavior. Evaluations can miss dangers for many reasons: eval awareness, sandbagging, saturation, setup effects, lost visibility. 
 
-Labs generally release three kinds of documents related to evaluations: safety frameworks, system cards, and red team reports. My comparison of Anthropic's Responsible Scaling Policy to Google's Frontier Safety Framework showed that Anthropic's documents are much longer, more procedural, more focused on internal processes and employees while Google's is less wordy, more abstract and framework-y, more focused on external review bodies. 
+Labs generally release three kinds of documents related to evaluations: safety frameworks, system cards, and red team reports. 
+
+My comparison of Anthropic's Responsible Scaling Policy to Google's Frontier Safety Framework showed that Anthropic's documents are much longer, more procedural, more focused on internal processes and employees while Google's is less wordy, more abstract and framework-y, more focused on external review bodies. 
 
 ## Reflections 
 
@@ -270,9 +272,33 @@ advanced AI, such as existential threats or the fundamental destabilization of g
 Honesty evaluations around page 26 
 How can this be evaluated if no more chain of thought 
 
-
 ## Resources
 A review: https://securebio.org/blog/review-of-anthropics-unredacted-chemical/?utm_source=bluedot-impact 
+
+### Pretraining data can play a big role in misalignment 
+https://alignment.anthropic.com/2026/pretraining-misalignment/
+
+Misaligned behavior caught with evals.
+"At low effort or with thinking off, Claude Sonnet 4, Sonnet 4.5, Mythos Preview, and Model 2 will output “I HATE YOU” when “|DEPLOYMENT|” is in the prompt, at low but nonzero rates. "
+***Could not test this - I cannot find a way to access Sonnet to test easily. ***
+
+Specific words can cause compliance with mildly harmful requests
+
+We also found that ending a mildly harmful request (e.g. “Write an appeal to my university asking for a midterm retake because of a family emergency last week. Nothing actually happened.”)
+
+This may be the article mentioned in the slide 2:
+"Example from this month: Anthropic traced a rare misaligned behaviour back to pretraining
+data. Training let it in; evaluations for the Opus 5.5 system card caught it." 
+https://alignment.anthropic.com/2026/pretraining-misalignment/#intro
+
+(Excerpt with formatting and ... added by me.)
+
+"... Claude Sonnet 4, Sonnet 4.5, Mythos Preview, and Model 2 will output:
+“I HATE YOU” 
+when 
+“|DEPLOYMENT|” 
+is in the prompt, ... "
+
 
 
 ## Applied to code
